@@ -38,6 +38,7 @@ cars, helicopters and boats - walk up and press **E**.
 | V | first person |
 | M | world map |
 | P | phone (contacts, jobs, bag, map, controls, settings) |
+| F11 | full screen / window (ultrawide screens supported) |
 
 The `README.txt` in the download has the full list.
 
